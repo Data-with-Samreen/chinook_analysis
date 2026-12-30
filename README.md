@@ -15,9 +15,11 @@
 | 8 | Top genre per country |Rock in almost every country; Argentina tied between Alternative & Punk and Rock tied at (8.91) each |
 
 ## 3 insights
-1.Rock dominates the entire store.It is the highest earning genre overall (826.65)
-2.Revenue is concentrated in few countries.USA alone earns (523.06) more than Canada and France combined.
-3.Argentina is the only country where another genre matches Rock .That's why 25 rows returned for 24 countries in Q 8.
+1. Rock dominates the entire store.It is the highest earning genre overall (826.65)
+
+2. Revenue is concentrated in few countries.USA alone earns (523.06) more than Canada and France combined.
+
+3. Argentina is the only country where another genre matches Rock .That's why 25 rows returned for 24 countries in Q 8.
 
 ## Files
 - chinook_analysis.sql - all queries with comments
