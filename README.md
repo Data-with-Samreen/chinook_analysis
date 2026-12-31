@@ -12,7 +12,7 @@
 | 5 | Monthly trend |60 months from 2009-01 (35.64) to 2013-12 |
 | 6 | Sales by support agent |Jane Peacock (833.04),Margaret Park (775.40),Steve Johnson (720.16) |
 | 7 | Customers with no Rock purchase |None, 0 rows |
-| 8 | Top genre per country |Rock in almost every country; Argentina tied between Alternative & Punk and Rock tied at (8.91) each |
+| 8 | Top genre per country |Rock in almost every country; Argentina tied between Alternative & Punk and Rock at (8.91) each |
 
 ## 3 insights
 1. Rock dominates the entire store.It is the highest earning genre overall (826.65)
